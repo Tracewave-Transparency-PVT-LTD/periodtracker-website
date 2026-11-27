@@ -12,6 +12,8 @@ export default function AboutPage() {
   const [error, setError] = useState(false);
 
   const fetchCMSContent = async () => {
+
+
     
     setLoading(true);
     setError(false);
