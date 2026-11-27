@@ -45,32 +45,32 @@ export default function PeriodEditingGuidePage() {
         }`}
       >
         {isToday ? (
-          <span className="text-[8px] text-[#b31158] font-bold uppercase tracking-wider leading-none mb-0.5">
+          <span className="text-[8px] text-[#FF699C] font-bold uppercase tracking-wider leading-none mb-0.5">
             TODAY
           </span>
         ) : null}
 
         <span
           className={`text-[12px] font-medium leading-none ${
-            isSelected || isToday ? 'text-[#b31158] font-bold' : 'text-[#1b1c1c]'
+            isSelected || isToday ? 'text-[#FF699C] font-bold' : 'text-[#1b1c1c]'
           }`}
         >
           {day}
         </span>
 
         {isSelected ? (
-          <div className="w-6 h-6 rounded-full bg-[#d53270] text-white flex items-center justify-center shadow-[0_2px_8px_rgba(213,50,112,0.35)] relative">
+          <div className="w-6 h-6 rounded-full bg-[#FF699C] text-white flex items-center justify-center shadow-[0_2px_8px_rgba(255,105,156,0.35)] relative">
             <Check className="w-3.5 h-3.5 stroke-[3]" />
             <span className="absolute -top-1 -right-1 w-3.5 h-3.5 rounded-full bg-white text-[#212121] text-[8px] font-bold flex items-center justify-center shadow-sm">
               {periodIndex}
             </span>
           </div>
         ) : isToday ? (
-          <div className="w-6 h-6 rounded-full border-2 border-[#b31158] bg-[#f5dce6]/40 flex items-center justify-center">
-            <span className="w-2 h-2 rounded-full bg-[#b31158]"></span>
+          <div className="w-6 h-6 rounded-full border-2 border-[#FF699C] bg-[#f5dce6]/40 flex items-center justify-center">
+            <span className="w-2 h-2 rounded-full bg-[#FF699C]"></span>
           </div>
         ) : (
-          <div className="w-6 h-6 rounded-full border border-[#f5dce6] bg-white flex items-center justify-center group-hover:border-[#d53270]/40 transition-colors"></div>
+          <div className="w-6 h-6 rounded-full border border-[#f5dce6] bg-white flex items-center justify-center group-hover:border-[#FF699C]/40 transition-colors"></div>
         )}
       </button>
     );
@@ -101,7 +101,7 @@ export default function PeriodEditingGuidePage() {
 
             <div className="flex items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
-                <CalendarDays className="w-5 h-5 text-[#b31158]" />
+                <CalendarDays className="w-5 h-5 text-[#FF699C]" />
                 <span className="text-sm font-semibold text-[#1b1c1c]">Interactive Flow Preview</span>
               </div>
             </div>
@@ -110,7 +110,7 @@ export default function PeriodEditingGuidePage() {
             <div className="w-full flex flex-col pt-1 pb-1">
               {/* Month Header */}
               <div className="flex items-center justify-center mb-3">
-                <span className="text-lg text-[#b31158] font-bold tracking-tight">November</span>
+                <span className="text-lg text-[#FF699C] font-bold tracking-tight">November</span>
               </div>
 
               {/* Weekdays Header */}
@@ -133,7 +133,7 @@ export default function PeriodEditingGuidePage() {
 
             {/* Micro-caption */}
             <div className="flex items-start gap-1.5 mt-4 pt-3 border-t border-[#f5dce6]/50 text-[#594046]">
-              <MousePointerClick className="w-4 h-4 text-[#b31158] shrink-0 mt-0.5" />
+              <MousePointerClick className="w-4 h-4 text-[#FF699C] shrink-0 mt-0.5" />
               <span className="text-[11px] leading-snug text-[#6c5962]">
                 Tapping dates easily connects or pauses your flow without losing past symptom logs.
               </span>
@@ -147,8 +147,8 @@ export default function PeriodEditingGuidePage() {
             <div className="w-full bg-white rounded-2xl p-4 shadow-[0_4px_18px_rgba(0,0,0,0.03)] border border-[#e0bec5]/30 flex flex-col hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] transition-all">
               <div className="flex items-start justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#b31158] shrink-0">
-                    <MousePointerClick className="w-5 h-5 text-[#b31158]" />
+                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#FF699C] shrink-0">
+                    <MousePointerClick className="w-5 h-5 text-[#FF699C]" />
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[#1b1c1c]">One-Tap Fast Logging</h3>
@@ -167,8 +167,8 @@ export default function PeriodEditingGuidePage() {
             <div className="w-full bg-white rounded-2xl p-4 shadow-[0_4px_18px_rgba(0,0,0,0.03)] border border-[#e0bec5]/30 flex flex-col hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] transition-all">
               <div className="flex items-start justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#b31158] shrink-0">
-                    <Globe className="w-5 h-5 text-[#b31158]" />
+                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#FF699C] shrink-0">
+                    <Globe className="w-5 h-5 text-[#FF699C]" />
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[#1b1c1c]">The 8-Day Clinical Gap Rule</h3>
@@ -184,8 +184,8 @@ export default function PeriodEditingGuidePage() {
               
               {/* Visual Rule Pill Callout */}
               <div className="ml-[52px] p-2.5 rounded-xl bg-[#eae7e7]/70 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1.5 text-xs">
-                <div className="flex items-center gap-1.5 text-[#b31158] font-bold">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#b31158]"></span>
+                <div className="flex items-center gap-1.5 text-[#FF699C] font-bold">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF699C]"></span>
                   Gap &lt; 8 days = Day 5, 6, 7…
                 </div>
                 <div className="flex items-center gap-1.5 text-[#594046] font-medium">
@@ -199,8 +199,8 @@ export default function PeriodEditingGuidePage() {
             <div className="w-full bg-white rounded-2xl p-4 shadow-[0_4px_18px_rgba(0,0,0,0.03)] border border-[#e0bec5]/30 flex flex-col hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] transition-all">
               <div className="flex items-start justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#b31158] shrink-0">
-                    <History className="w-5 h-5 text-[#b31158]" />
+                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#FF699C] shrink-0">
+                    <History className="w-5 h-5 text-[#FF699C]" />
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[#1b1c1c]">12-Month Calibration</h3>
@@ -219,8 +219,8 @@ export default function PeriodEditingGuidePage() {
             <div className="w-full bg-white rounded-2xl p-4 shadow-[0_4px_18px_rgba(0,0,0,0.03)] border border-[#e0bec5]/30 flex flex-col hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] transition-all">
               <div className="flex items-start justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#b31158] shrink-0">
-                    <SlidersHorizontal className="w-5 h-5 text-[#b31158]" />
+                  <div className="w-10 h-10 rounded-full bg-[#f5dce6] flex items-center justify-center text-[#FF699C] shrink-0">
+                    <SlidersHorizontal className="w-5 h-5 text-[#FF699C]" />
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[#1b1c1c]">Adjust Period Duration</h3>
