@@ -227,6 +227,21 @@ export default function PrivacyPolicyPage() {
                       <p className="leading-relaxed">You maintain full ownership of your data at all times. You can download a complete PDF report of your cycle metrics, temperatures, symptoms, and histories at any time. Clicking "Delete Account" inside the Profile screen permanently deletes all records from our secure servers and local device sandboxes immediately.</p>
                     </section>
 
+                    <hr className="border-gray-100" />
+
+                    <section id="eu-representative" className="scroll-mt-24 space-y-4">
+                      <h2 className="flex items-center gap-3">
+                        <div className="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600"><ShieldCheck className="w-4 h-4"/></div>
+                        6. EU Representative (Article 27 GDPR)
+                      </h2>
+                      <p className="leading-relaxed">
+                        For individuals located in the European Union or European Economic Area, where applicable under Article 27 of the General Data Protection Regulation (GDPR), you can contact our designated representative regarding your data privacy rights at:
+                      </p>
+                      <p className="leading-relaxed">
+                        <strong>Email:</strong> <a href="mailto:support@tracewavetransparency.com" className="text-[#FF5E8C] hover:underline font-bold">support@tracewavetransparency.com</a>
+                      </p>
+                    </section>
+
                   </div>
                 </div>
               ) : null}

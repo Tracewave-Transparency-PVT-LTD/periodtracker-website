@@ -3,10 +3,12 @@
 import React, { useState, useEffect } from 'react';
 import { Cookie, X } from 'lucide-react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 export default function CookieBanner() {
   const [show, setShow] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     // Check local storage after mount (client-side only)
@@ -23,6 +25,11 @@ export default function CookieBanner() {
       setShow(false);
     }, 300); // Matches transition duration
   };
+
+  // Do not show cookie banner on standalone guide/app pages
+  if (pathname === '/period-editing-guide' || pathname?.startsWith('/period-editing-guide/')) {
+    return null;
+  }
 
   if (!show) return null;
 
