@@ -12,8 +12,11 @@ export default function AboutPage() {
   const [error, setError] = useState(false);
 
   const fetchCMSContent = async () => {
+    
     setLoading(true);
     setError(false);
+
+    
     try {
       const response = await fetch('https://flo-tracker-api.tracewavetransparency.com/api/v1/admin/cms/list_cms', {
         method: 'POST',
